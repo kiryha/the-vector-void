@@ -2,6 +2,8 @@
 
 **Post-Apocalyptic Sci-Fi Adventure Series — Built on First-Principles Computer Science**
 
+![](bible/images/environments.jpeg)
+
 *The Vector Void* is a vertical (`9:16`) animated sci-fi comedy-adventure series (~120 seconds per episode for TikTok, YouTube Shorts, and Reels) inspired by *Futurama*, *Rick and Morty*, and *Love, Death + Robots*.
 
 Centuries after civilization collapsed, humanity survives inside the towering, rusted ruins of **Chicago** using 18th-century mechanics, steam, and crude electricity—surrounded by sealed Old-World relics and malfunctioning autonomous machines. A ragtag five-member salvage crew (**2 robots + 3 humans**) takes high-risk contracts across Chicago's fractured districts, using first-principles **Computer Science logic** to outsmart lethal machines, crack ancient vaults, and survive guild scams—while uncovering a deeper recursive mystery hidden inside the Void.
