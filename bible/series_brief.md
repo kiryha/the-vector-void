@@ -1,4 +1,5 @@
 # Series Creation Brief — *The Vector Void*
+![](images/shots.jpg)
 
 ## 1. High Concept
 

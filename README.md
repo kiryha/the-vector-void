@@ -1,8 +1,7 @@
 # The Vector Void
 
 **Post-Apocalyptic Sci-Fi Adventure Series — Built on First-Principles Computer Science**
-
-![](bible/images/environments.jpeg)
+![](bible/images/high-concept.jpg)
 
 *The Vector Void* is a vertical (`9:16`) animated sci-fi comedy-adventure series (~120 seconds per episode for TikTok, YouTube Shorts, and Reels) inspired by *Futurama*, *Rick and Morty*, and *Love, Death + Robots*.
 
