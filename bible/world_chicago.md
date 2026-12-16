@@ -1,4 +1,5 @@
 # World & Visual Canon — Post-Collapse Chicago
+![](images/chicago.jpg)
 
 ## 1. Setting Overview: The Ruins of Chicago
 
