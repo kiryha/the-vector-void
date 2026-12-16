@@ -6,6 +6,7 @@ Visual Rule: **35mm photorealistic materials, textures, and lighting** combined 
 ---
 
 ## 1. ROBERTO (Robot) — Warehouse Titan / Romantic Order Freak
+![](bible/images/Roberto.jpg)
 
 - **Archetype:** The Stoic Giant + Secret Poet
 - **Team Function:** Structure, formal rules, inventory/state logic, "correctness pressure," deadpan straight-man.
@@ -27,6 +28,7 @@ Built to manage supply chains; kept counting units cleanly while civilization co
 ---
 
 ## 2. MAX (Robot) — Maintenance Gremlin / Gifted Chaos Engineer
+![](bible/images/Max.jpg)
 
 - **Archetype:** The Feral Inventor + Gifted Kid With No Brakes
 - **Team Function:** Hardware hacker; rigs relays, gauges, and contraptions in seconds; triggers unintended mechanical twists.
@@ -48,6 +50,7 @@ Grew up in the Robot Union Stock Yards stripping dead robots to keep others runn
 ---
 
 ## 3. FRANK RAZOR (Human, Male, 50s) — Lucky Rogue / Relic Hound
+![](bible/images/Frank.jpg)
 
 - **Archetype:** The Charming Rogue ("Human Bender") + Seasoned Survivor
 - **Team Function:** Relic spotter, fast-talker, shortcut taker (who accidentally trips the episode's trap), morale & swagger.
@@ -68,6 +71,7 @@ Loud confidence, party energy, shameless swagger—looks like a selfish hustler 
 ---
 
 ## 4. LUNA CORTEZ (Human, Female, 30s) — Firestarter / Team Engine
+![](bible/images/Luna.jpg)
 
 - **Archetype:** The Instigator + Anti-Tyranny Protector
 - **Team Function:** Forward momentum, combat/action muscle, stress-tester of bad plans, moral firewall against authoritarian tech.
