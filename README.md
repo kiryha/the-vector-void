@@ -7,10 +7,15 @@
 
 Centuries after civilization collapsed, humanity survives inside the towering, rusted ruins of **Chicago** using 18th-century mechanics, steam, and crude electricity—surrounded by sealed Old-World relics and malfunctioning autonomous machines. A ragtag five-member salvage crew (**2 robots + 3 humans**) takes high-risk contracts across Chicago's fractured districts, using first-principles **Computer Science logic** to outsmart lethal machines, crack ancient vaults, and survive guild scams—while uncovering a deeper recursive mystery hidden inside the Void.
 
-### Series Bible
-- [**Series Brief**](bible/series_brief.md) — Core concept, ~120s episode engine, and 2-gate script workflow
-- [**Characters**](bible/characters.md) — Core 5 cast profiles, proportions, arcs, and comedy dynamics
-- [**World: Chicago**](bible/world_chicago.md) — Post-collapse districts, machine rules, Void mystery lore, and 35mm visual style
+### The Vector Void Bible
+#### [**Series Brief**](bible/series_brief.md) — Core concept, ~120s episode engine, and 2-gate script workflow
+![](bible/images/shots.jpg)
+
+#### [**Characters**](bible/characters.md) — Core 5 cast profiles, proportions, arcs, and comedy dynamics
+![](bible/images/characters.jpg)
+
+#### [**World: Chicago**](bible/world_chicago.md) — Post-collapse districts, machine rules, Void mystery lore, and 35mm visual style
+![](bible/images/chicago.jpg)
 
 ---
 
