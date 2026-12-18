@@ -3,7 +3,7 @@
 Format: **5 main characters** (**2 robots, 3 humans**) designed for `9:16` vertical ~120-second episodes.  
 Visual Rule: **35mm photorealistic materials, textures, and lighting** combined with **exaggerated cartoon proportions** for instant silhouette readability and comedic contrast.
 
-![](images/characters.jpeg)
+![](images/characters.jpg)
 
 ---
 
