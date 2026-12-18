@@ -5,7 +5,77 @@ Visual Rule: **35mm photorealistic materials, textures, and lighting** combined 
 
 ---
 
-## 1. ROBERTO (Robot) — Warehouse Titan / Romantic Order Freak
+## LUNA CORTEZ (Human, Female, 30s) — Firestarter / Team Engine
+![](images/Luna.jpg)
+
+- **Archetype:** The Instigator + Anti-Tyranny Protector
+- **Team Function:** Forward momentum, combat/action muscle, stress-tester of bad plans, moral firewall against authoritarian tech.
+- **Proportions & Look:** Athletic, dynamic silhouette—exaggerated strong shoulders/forearms, sharp expressive eyes, compact tactical salvage coat with riveted metal shoulder guards, heavy boots, and kinetic posture.
+
+### Personality & Comedy Engine
+Pure forward momentum. Refuses passivity, questions authority on reflex, and forces ideas into immediate action.
+- **Signature Obsession:** Hunting the truth behind the faction/system that destroyed her settlement; never letting injustice feel "normal."
+- **Taboo:** Zero harm or threats toward children—an absolute, instant red line.
+- **Private Shame:** Once trusted an official "orderly system" and froze while rules failed her family; rebuilt herself around *"never again."*
+- **Joke Style:** Brain-over-brawn intimidation and dry, high-pressure sarcasm (*"If thinking hurts, tell me—I'll talk slower."*).
+
+### Drama & Void Mystery Hook
+- **Wound:** *"Systems don't save people. People do."*
+- **Arc:** From **justice as revenge** → to **justice as protection**.
+- **Mystery Seed:** The emblem from the automated raid that wiped out her old enclave matches deep-infrastructure Vector hardware.
+
+---
+
+![](images/Luna-face.jpg)
+
+## FRANK RAZOR (Human, Male, 50s) — Lucky Rogue / Relic Hound
+![](images/Frank.jpg)
+
+- **Archetype:** The Charming Rogue ("Human Bender") + Seasoned Survivor
+- **Team Function:** Relic spotter, fast-talker, shortcut taker (who accidentally trips the episode's trap), morale & swagger.
+- **Proportions & Look:** Tall, lean, exaggerated broad-shouldered frame with long legs, sharp angular jaw/nose caricature, weathered skin texture, crooked grin, and a stitched salvaged-leather duster with utility straps.
+
+### Personality & Comedy Engine
+Loud confidence, party energy, shameless swagger—looks like a selfish hustler on the surface, fiercely loyal when the doors lock.
+- **Signature Obsession:** Spotting what everyone else misses—hidden seams, fake rust, off-kilter geometry (*"Something's wrong with this wall."*).
+- **Taboo:** Never answers direct questions about his past; deflects with a joke, a bet, or sudden competence.
+- **Private Shame:** Survivor's guilt—he made it out of something catastrophic too easily and broke a promise along the way.
+- **Joke Style:** Outrageous competence flexes + street-scam optimism (*"Relax. I've broken worse machines for less money."*).
+
+### Drama & Void Mystery Hook
+- **Wound:** *"I broke a promise once."*
+- **Arc:** From **charming survivor** → to **accountable mentor**.
+- **Mystery Seed:** Recognizes Old-World interfaces and spatial anomalies *too* fast—as if he has seen clean versions of Chicago that shouldn't exist in his lifetime.
+
+---
+
+![](images/Frank-face.jpg)
+
+## MAYA (Human, Girl, ~11–12) — Apprentice Spark / Pattern Spotter
+![](images/Maya.jpg)
+
+- **Archetype:** The Sharp Kid + Future Systems Architect
+- **Team Function:** Pattern recognition, cutting through adult BS with one devastatingly simple question, emotional bridge between humans and robots.
+- **Proportions & Look:** Small, wiry frame with an oversized expressive head, huge observant green eyes, wild untamed hair silhouette, oversized patched red utility jacket, cargo pants, and a heavy crossbody book bag—rendered with full photorealistic skin freckles, frizz, scuffs, and fabric wear.
+
+### Personality & Comedy Engine
+Fearless, observant, allergic to excuses. Reads salvaged pre-collapse sci-fi novels (Verne, Wells, Doyle) like sacred blueprints.
+- **Signature Obsession:** Collecting intact books/manuals and reverse-engineering *why* Old-World rules work.
+- **Taboo:** Never admit fear in front of adults (convinced that if she panics, the grown-ups will fall apart).
+- **Private Shame:** Sometimes wishes messy human arguments were as simple to delete as machine states—and hates herself when she thinks like a cold robot.
+- **Joke Style:** Deadpan logic bombs + brutally timed juvenile/"your-mama" roasts delivered mid-crisis (*"Probably is not a tool."*).
+
+### Drama & Void Mystery Hook
+- **Wound:** *"Adults lie for comfort. I want proof."*
+- **Arc:** From **curiosity as escape** → to **knowledge as power to rebuild**.
+- **Mystery Seed:** Notices that damaged Old-World books and Chicago street grids occasionally contain subtle, impossible repetitions.
+
+---
+
+![](images/Maya-face.jpg)
+
+
+## ROBERTO (Robot) — Warehouse Titan / Romantic Order Freak
 ![](images/Roberto.jpg)
 
 - **Archetype:** The Stoic Giant + Secret Poet
@@ -29,7 +99,7 @@ Built to manage supply chains; kept counting units cleanly while civilization co
 
 ![](images/Roberto-face.jpg)
 
-## 2. MAX (Robot) — Maintenance Gremlin / Gifted Chaos Engineer
+## MAX (Robot) — Maintenance Gremlin / Gifted Chaos Engineer
 ![](images/Max.jpg)
 
 - **Archetype:** The Feral Inventor + Gifted Kid With No Brakes
@@ -51,76 +121,6 @@ Grew up in the Robot Union Stock Yards stripping dead robots to keep others runn
 
 ---
 ![](images/Max-face.jpg)
-
-## 3. FRANK RAZOR (Human, Male, 50s) — Lucky Rogue / Relic Hound
-![](images/Frank.jpg)
-
-- **Archetype:** The Charming Rogue ("Human Bender") + Seasoned Survivor
-- **Team Function:** Relic spotter, fast-talker, shortcut taker (who accidentally trips the episode's trap), morale & swagger.
-- **Proportions & Look:** Tall, lean, exaggerated broad-shouldered frame with long legs, sharp angular jaw/nose caricature, weathered skin texture, crooked grin, and a stitched salvaged-leather duster with utility straps.
-
-### Personality & Comedy Engine
-Loud confidence, party energy, shameless swagger—looks like a selfish hustler on the surface, fiercely loyal when the doors lock.
-- **Signature Obsession:** Spotting what everyone else misses—hidden seams, fake rust, off-kilter geometry (*"Something's wrong with this wall."*).
-- **Taboo:** Never answers direct questions about his past; deflects with a joke, a bet, or sudden competence.
-- **Private Shame:** Survivor's guilt—he made it out of something catastrophic too easily and broke a promise along the way.
-- **Joke Style:** Outrageous competence flexes + street-scam optimism (*"Relax. I've broken worse machines for less money."*).
-
-### Drama & Void Mystery Hook
-- **Wound:** *"I broke a promise once."*
-- **Arc:** From **charming survivor** → to **accountable mentor**.
-- **Mystery Seed:** Recognizes Old-World interfaces and spatial anomalies *too* fast—as if he has seen clean versions of Chicago that shouldn't exist in his lifetime.
-
----
-
-![](images/Frank-face.jpg)
-
-## 4. LUNA CORTEZ (Human, Female, 30s) — Firestarter / Team Engine
-![](images/Luna.jpg)
-
-- **Archetype:** The Instigator + Anti-Tyranny Protector
-- **Team Function:** Forward momentum, combat/action muscle, stress-tester of bad plans, moral firewall against authoritarian tech.
-- **Proportions & Look:** Athletic, dynamic silhouette—exaggerated strong shoulders/forearms, sharp expressive eyes, compact tactical salvage coat with riveted metal shoulder guards, heavy boots, and kinetic posture.
-
-### Personality & Comedy Engine
-Pure forward momentum. Refuses passivity, questions authority on reflex, and forces ideas into immediate action.
-- **Signature Obsession:** Hunting the truth behind the faction/system that destroyed her settlement; never letting injustice feel "normal."
-- **Taboo:** Zero harm or threats toward children—an absolute, instant red line.
-- **Private Shame:** Once trusted an official "orderly system" and froze while rules failed her family; rebuilt herself around *"never again."*
-- **Joke Style:** Brain-over-brawn intimidation and dry, high-pressure sarcasm (*"If thinking hurts, tell me—I'll talk slower."*).
-
-### Drama & Void Mystery Hook
-- **Wound:** *"Systems don't save people. People do."*
-- **Arc:** From **justice as revenge** → to **justice as protection**.
-- **Mystery Seed:** The emblem from the automated raid that wiped out her old enclave matches deep-infrastructure Vector hardware.
-
----
-
-![](images/Luna-face.jpg)
-
-
-## 5. MAYA (Human, Girl, ~11–12) — Apprentice Spark / Pattern Spotter
-![](images/Maya.jpg)
-
-- **Archetype:** The Sharp Kid + Future Systems Architect
-- **Team Function:** Pattern recognition, cutting through adult BS with one devastatingly simple question, emotional bridge between humans and robots.
-- **Proportions & Look:** Small, wiry frame with an oversized expressive head, huge observant green eyes, wild untamed hair silhouette, oversized patched red utility jacket, cargo pants, and a heavy crossbody book bag—rendered with full photorealistic skin freckles, frizz, scuffs, and fabric wear.
-
-### Personality & Comedy Engine
-Fearless, observant, allergic to excuses. Reads salvaged pre-collapse sci-fi novels (Verne, Wells, Doyle) like sacred blueprints.
-- **Signature Obsession:** Collecting intact books/manuals and reverse-engineering *why* Old-World rules work.
-- **Taboo:** Never admit fear in front of adults (convinced that if she panics, the grown-ups will fall apart).
-- **Private Shame:** Sometimes wishes messy human arguments were as simple to delete as machine states—and hates herself when she thinks like a cold robot.
-- **Joke Style:** Deadpan logic bombs + brutally timed juvenile/"your-mama" roasts delivered mid-crisis (*"Probably is not a tool."*).
-
-### Drama & Void Mystery Hook
-- **Wound:** *"Adults lie for comfort. I want proof."*
-- **Arc:** From **curiosity as escape** → to **knowledge as power to rebuild**.
-- **Mystery Seed:** Notices that damaged Old-World books and Chicago street grids occasionally contain subtle, impossible repetitions.
-
----
-
-![](images/Maya-face.jpg)
 
 ## Ensemble Dynamics (120-Second Comedy Fuel)
 
