@@ -27,6 +27,8 @@ Built to manage supply chains; kept counting units cleanly while civilization co
 
 ---
 
+![](images/Roberto-face.jpg)
+
 ## 2. MAX (Robot) — Maintenance Gremlin / Gifted Chaos Engineer
 ![](images/Max.jpg)
 
@@ -48,6 +50,7 @@ Grew up in the Robot Union Stock Yards stripping dead robots to keep others runn
 - **Mystery Seed:** Occasionally builds components from muscle memory whose schematics shouldn't exist in maintenance firmware.
 
 ---
+![](images/Max-face.jpg)
 
 ## 3. FRANK RAZOR (Human, Male, 50s) — Lucky Rogue / Relic Hound
 ![](images/Frank.jpg)
@@ -70,6 +73,8 @@ Loud confidence, party energy, shameless swagger—looks like a selfish hustler 
 
 ---
 
+![](images/Frank-face.jpg)
+
 ## 4. LUNA CORTEZ (Human, Female, 30s) — Firestarter / Team Engine
 ![](images/Luna.jpg)
 
@@ -91,6 +96,9 @@ Pure forward momentum. Refuses passivity, questions authority on reflex, and for
 
 ---
 
+![](images/Luna-face.jpg)
+
+
 ## 5. MAYA (Human, Girl, ~11–12) — Apprentice Spark / Pattern Spotter
 ![](images/Maya.jpg)
 
@@ -111,6 +119,8 @@ Fearless, observant, allergic to excuses. Reads salvaged pre-collapse sci-fi nov
 - **Mystery Seed:** Notices that damaged Old-World books and Chicago street grids occasionally contain subtle, impossible repetitions.
 
 ---
+
+![](images/Maya-face.jpg)
 
 ## Ensemble Dynamics (120-Second Comedy Fuel)
 
