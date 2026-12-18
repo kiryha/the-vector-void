@@ -7,6 +7,11 @@
 
 Centuries after civilization collapsed, humanity survives inside the towering, rusted ruins of **Chicago** using 18th-century mechanics, steam, and crude electricity—surrounded by sealed Old-World relics and malfunctioning autonomous machines. A ragtag five-member salvage crew (**2 robots + 3 humans**) takes high-risk contracts across Chicago's fractured districts, using first-principles **Computer Science logic** to outsmart lethal machines, crack ancient vaults, and survive guild scams—while uncovering a deeper recursive mystery hidden inside the Void.
 
+### Series Bible
+- [**Series Brief**](bible/series_brief.md) — Core concept, ~120s episode engine, and 2-gate script workflow
+- [**Characters**](bible/characters.md) — Core 5 cast profiles, proportions, arcs, and comedy dynamics
+- [**World: Chicago**](bible/world_chicago.md) — Post-collapse districts, machine rules, Void mystery lore, and 35mm visual style
+
 ---
 
 ## Project Specifications
@@ -76,5 +81,5 @@ Read these rules before creating or editing any files in this repository:
    - Episodes are **entertainment-first (~120s)**—never write dry schoolhouse lectures. Show physical mechanisms, character friction, and sharp twists.
    - Visual descriptions must respect **`9:16` vertical framing** and **35mm photorealistic textures/lighting with exaggerated cartoon proportions**.
 4. **Task Routing:**
-   - **Scriptwriting / Story Tasks:** Read `bible/series_brief.md`, `bible/characters.md`, `bible/world_chicago.md`, `episodes/s01/season_01_arc.md`, and the target chapter in `bible/cs_source/`. Always follow the **2-Gate Showrunner Workflow** defined in `bible/series_brief.md` (propose a logic-checked 1-page Treatment first; write the full script only after approval).
-   - **AI / 3D Pipeline Tasks:** Read `pipeline/README.md` and update the dedicated module doc (`01`–`04`), keeping prompts, repeatable workflows, and QA criteria concise and actionable.
+   - **Scriptwriting / Story Tasks:** Read [bible/series_brief.md](bible/series_brief.md), [bible/characters.md](bible/characters.md), [bible/world_chicago.md](bible/world_chicago.md), [episodes/s01/season_01_arc.md](episodes/s01/season_01_arc.md), and the target chapter in `bible/cs_source/`. Always follow the **2-Gate Showrunner Workflow** defined in [bible/series_brief.md](bible/series_brief.md) (propose a logic-checked 1-page Treatment first; write the full script only after approval).
+   - **AI / 3D Pipeline Tasks:** Read [pipeline/README.md](pipeline/README.md) and update the dedicated module doc (`01`–`04`), keeping prompts, repeatable workflows, and QA criteria concise and actionable.
