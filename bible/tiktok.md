@@ -1,7 +1,7 @@
 # TikTok & Shorts Strategy — *The Vector Void*
+![](images/marina-towers-banner.jpg)
 
 Strategy for publishing **intermediate results** (workflow experiments, character tests, environment studies, single-scene clips) as standalone vertical shorts on TikTok, YouTube Shorts, and Reels while the full series is still in development.
----
 
 ## 1. Core Principle
 
