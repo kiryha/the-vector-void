@@ -1,5 +1,9 @@
 # The Vector Void
+
 **Post-Apocalyptic Sci-Fi Adventure Series — Built on First-Principles Computer Science**
+
+**Watch:** [TikTok @the.vector.void](https://www.tiktok.com/@the.vector.void) · [YouTube @the-vector-void](https://www.youtube.com/@the-vector-void)
+
 ![](bible/images/high-concept.jpg)
 
 Post-apocalyptic Chicago, 256 years from now. Humans have forgotten science. Robots have lost their purpose. Together, they rediscover Computer Science and the meaning of existence.
@@ -32,7 +36,7 @@ Centuries after civilization collapsed, humanity survives inside the towering, r
 | **Setting** | Post-collapse **Chicago** districts (Loop, Ravenswood, Lincoln Park, Marina City, etc.) |
 | **Visual Style** | **35mm Photorealistic** materials, lighting, and film grain paired with **exaggerated cartoon character proportions** |
 | **Story Spine** | 1 Episode = 1 CS Concept from the 10-Part *Ladder of Abstraction* (`bible/cs_source/`) + slow-burn multi-season mystery |
-| **Social Presence** | TikTok `@the.vector.void` (+ YouTube Shorts): standalone 10–30s shorts from in-progress work, 5–7 per week (see [bible/tiktok.md](bible/tiktok.md)) |
+| **Social Presence** | [TikTok @the.vector.void](https://www.tiktok.com/@the.vector.void) + [YouTube @the-vector-void](https://www.youtube.com/@the-vector-void) Shorts: standalone 10–30s shorts from in-progress work, 5–7 per week (see [bible/tiktok.md](bible/tiktok.md)) |
 
 ---
 
