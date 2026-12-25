@@ -1,9 +1,6 @@
 # TikTok & Shorts Strategy — *The Vector Void*
 
 Strategy for publishing **intermediate results** (workflow experiments, character tests, environment studies, single-scene clips) as standalone vertical shorts on TikTok, YouTube Shorts, and Reels while the full series is still in development.
-
-> Source: ChatGPT consultation *"[ TVV ] TikTok Posting Strategy"* (Dec 2026), summarized. Original PDF: `C:\Users\kko8\OneDrive\projects\the_vector_void\prep\_misc\[ TVV ] TikTok Posting Strategy.pdf`
-
 ---
 
 ## 1. Core Principle
