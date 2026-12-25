@@ -1,7 +1,8 @@
 # The Vector Void
-
 **Post-Apocalyptic Sci-Fi Adventure Series — Built on First-Principles Computer Science**
 ![](bible/images/high-concept.jpg)
+
+Post-apocalyptic Chicago, 256 years from now. Humans have forgotten science. Robots have lost their purpose. Together, they rediscover Computer Science and the meaning of existence.
 
 *The Vector Void* is a vertical (`9:16`) animated sci-fi comedy-adventure series (~120 seconds per episode for TikTok, YouTube Shorts, and Reels) inspired by *Futurama*, *Rick and Morty*, and *Love, Death + Robots*.
 
