@@ -18,6 +18,8 @@ Centuries after civilization collapsed, humanity survives inside the towering, r
 #### [**World: Chicago**](bible/world_chicago.md) — Post-collapse districts, machine rules, Void mystery lore, and 35mm visual style
 ![](bible/images/chicago.jpg)
 
+#### [**TikTok & Shorts Strategy**](bible/tiktok.md) — Posting work-in-progress results as standalone shorts: content pillars, hooks, cadence, hashtags, and metrics
+
 ---
 
 ## Project Specifications
@@ -30,6 +32,7 @@ Centuries after civilization collapsed, humanity survives inside the towering, r
 | **Setting** | Post-collapse **Chicago** districts (Loop, Ravenswood, Lincoln Park, Marina City, etc.) |
 | **Visual Style** | **35mm Photorealistic** materials, lighting, and film grain paired with **exaggerated cartoon character proportions** |
 | **Story Spine** | 1 Episode = 1 CS Concept from the 10-Part *Ladder of Abstraction* (`bible/cs_source/`) + slow-burn multi-season mystery |
+| **Social Presence** | TikTok `@the.vector.void` (+ YouTube Shorts): standalone 10–30s shorts from in-progress work, 5–7 per week (see [bible/tiktok.md](bible/tiktok.md)) |
 
 ---
 
@@ -56,6 +59,7 @@ the-vector-void/
 │   ├── series_brief.md         # Core concept, story engine, 2-gate script workflow
 │   ├── characters.md           # Core 5 cast profiles, proportions, arcs & dynamics
 │   ├── world_chicago.md        # Chicago districts, tech rules, recursive lore & 35mm style
+│   ├── tiktok.md               # Shorts strategy: pillars, hooks, cadence, hashtags & metrics
 │   └── cs_source/              # Read-only CS source material (from the original CS book)
 │       ├── toc.md              # 10-Part / 40-Chapter CS Ladder of Abstraction
 │       └── part_01_numbers.md  # Season 1 CS concepts (Chapters 1.1–1.4)
@@ -88,4 +92,5 @@ Read these rules before creating or editing any files in this repository:
    - Visual descriptions must respect **`9:16` vertical framing** and **35mm photorealistic textures/lighting with exaggerated cartoon proportions**.
 4. **Task Routing:**
    - **Scriptwriting / Story Tasks:** Read [bible/series_brief.md](bible/series_brief.md), [bible/characters.md](bible/characters.md), [bible/world_chicago.md](bible/world_chicago.md), [episodes/s01/season_01_arc.md](episodes/s01/season_01_arc.md), and the target chapter in `bible/cs_source/`. Always follow the **2-Gate Showrunner Workflow** defined in [bible/series_brief.md](bible/series_brief.md) (propose a logic-checked 1-page Treatment first; write the full script only after approval).
+   - **Social / Shorts Tasks (captions, hooks, hashtags, posting plans):** Read [bible/tiktok.md](bible/tiktok.md) plus the relevant character/world docs. Every short must stand alone for a first-time viewer and carry one idea.
    - **AI / 3D Pipeline Tasks:** Read [pipeline/README.md](pipeline/README.md) and update the dedicated module doc (`01`–`04`), keeping prompts, repeatable workflows, and QA criteria concise and actionable.
