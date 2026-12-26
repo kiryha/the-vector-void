@@ -1,7 +1,7 @@
-# TikTok & Shorts Strategy — *The Vector Void*
+# TikTok & Shorts Strategy & Script Playbook — *The Vector Void*
 ![](images/marina-towers-banner.jpg)
 
-Strategy for publishing **intermediate results** (workflow experiments, character tests, environment studies, single-scene clips) as standalone vertical shorts on TikTok, YouTube Shorts, and Reels while the full series is still in development.
+Strategy and scriptwriting playbook for publishing **intermediate results** (workflow experiments, character tests, environment studies, single-scene clips) as standalone vertical shorts on TikTok, YouTube Shorts, and Reels while the full series is still in development.
 
 ## 1. Core Principle
 
@@ -37,7 +37,7 @@ Conceptual loop: *publish → TikTok shows it to likely-interested viewers → o
 | :--- | :--- |
 | Posting frequency | **5–7 videos/week** (aim for 1/day) |
 | Initial experiment | **30 days** before drawing major conclusions |
-| Video length | **10–30 s**, self-contained scenes |
+| Video length | **Driven by dialogue length** (typically 15–45 s, no artificial cap), self-contained scenes |
 | Posting time | **7 PM Chicago time** (adjust from data) |
 | Buffer | **5–7 finished, unpublished videos** |
 
@@ -49,22 +49,65 @@ These are experimental starting points, not algorithm requirements. Daily postin
 
 A movie audience has already committed; a TikTok audience must be won in the first seconds. **Lead with the most emotionally engaging shot** (e.g., a character close-up), not the establishing wide.
 
-Reference structure for a ~20 s short:
+Reference structure (example ~20 s pacing, scales organically with dialogue length):
 
-| Time | Beat | Example (Maya / Roberto / Max clip) |
+| Beat | Job | Example (Maya / Roberto / Max clip) |
 | :--- | :--- | :--- |
-| **0–2 s** | **Hook** | Maya's expressive close-up asking an intriguing question |
-| **2–5 s** | **Context** | Reveal the robots and the post-apocalyptic environment |
-| **5–16 s** | **Discovery** | Roberto demonstrates the concept |
-| **16–20 s** | **Payoff** | Unexpected conclusion, joke, or reaction from Max |
+| **Hook** | Stop the scroll (first ~2 s) | Provocative claim, weird observation, or Maya's expressive close-up asking an intriguing question. Never open with a dry definition. |
+| **Context** | Ground the scene | Reveal the robots and the post-apocalyptic environment; tie the topic to immediate survival stakes. |
+| **Discovery** | The CS / Science insight | Show the logic through a concrete mechanism or comparison—max 1–2 crisp lines, zero classroom lecturing (per [series_brief.md](series_brief.md)). |
+| **Payoff** | Comedic button | Deflation, selfish/literal misapplication, exposed flaw, or a silent deadpan reaction shot. |
 
 - **Always burn in subtitles**: the core idea must land with sound off.
 - **One idea per video.**
-- Discovery beats still follow the series rule from [series_brief.md](series_brief.md): show the concept through a physical mechanism, not a classroom lecture.
 
 ---
 
-## 5. Content Pillars
+## 5. Shorts Script Playbook (Raw Idea → Script Workflow)
+
+Rules for turning a 2-minute raw dialogue draft into a funny, postable short.
+
+### Input (What You Provide)
+1. **Image(s)** *(optional)*: path or attachment showing who is in frame and where.
+2. **Raw dialogue**: any language (Russian/English), any rough quality.
+3. **Concept** *(optional)*: one-line note on the target idea.
+
+### Output Format (Exact Structure Every Time)
+1. **Analysis**
+   - **What's flat:** one line diagnosing why the raw draft sounds like a textbook or lacks dramatic friction.
+   - **The idea:** one sentence (one core idea per video).
+   - **Fact check:** one line verifying technical/CS accuracy (or noting an intentional comedic simplification).
+2. **Script (Minimal Classic Format)**
+   - **Word count & estimated duration** at the top (calculated from spoken words and character speech rates + pauses; never force an arbitrary duration limit).
+   - **No detailed environment or camera/shot descriptions** — the existing images already carry the visuals. Include only character names, spoken dialogue, and brief acting/reaction beats (e.g., *(pause)*, *(deadpan)*, *Luna narrows her eyes*).
+   - Paced around **Hook → Context → Discovery → Payoff**.
+   - **No video-model prompts** unless explicitly requested.
+3. **TikTok / Shorts Metadata**
+   - **Title:** punchy hook/title for YouTube Shorts & TikTok cover.
+   - **Description:** 1-line hook question + 1-line universe premise.
+   - **Hashtags:** 3–5 targeted tags (`#TheVectorVoid` + `#SciFi` + 1–3 pillar/topic tags).
+
+### Comedy Engine
+**Someone explains a powerful concept → another character applies it selfishly or literally → reality deflates it.**
+> *"Can you turn a rat into a steak?" / "In a picture? Absolutely." / "Useless technology."*
+
+**Payoff types to rotate:** deflation · taking it too literally · character flaw exposed (e.g., Max hiding a screwdriver) · offended robot pride (*"Several billion opinions."*) · silent deadpan stare (often funnier than dialogue).
+
+### Character Voices & Speech Rates
+
+| Character | Speech Rate | Role in a Short | Voice / Attitude |
+| :--- | :---: | :--- | :--- |
+| **Max** | ~2.8 w/s | Hyper hardware gremlin | Fast, proud, roasts human biology (*"You didn't choose that. Your low blood sugar chose that."*) |
+| **Maya** | ~2.6 w/s | Sharp pattern spotter | One devastatingly simple question, deadpan logic (*"But a number doesn't tell you what a word means!"*) |
+| **Luna** | ~2.4 w/s | Impatient pragmatist | Cuts through jargon, dry high-pressure sarcasm (*"Whoa. Start with what I know. I can count."*) |
+| **Roberto** | ~2.2 w/s | Pedantic warehouse titan | Polite verbal devastation in a soothing customer-service voice (*"That is not a plan; that is a panic attack with tools."*) |
+| **Frank** | ~2.0 w/s | Charming hustler | Money, food, vanity, slow deliberate pauses (*"I'd appreciate being represented as a fairly large number."*) |
+
+- **Duration math:** `spoken words ÷ character speech rate + pauses/reactions (0.5–1.5 s per comedic pause, 1–2 s for reaction beats)`.
+
+---
+
+## 6. Content Pillars
 
 Don't limit the channel to CS explainers; the world appeals to several overlapping audiences.
 
@@ -92,7 +135,7 @@ Percentages are a starting point; let audience behavior reshape them. Keep produ
 
 ---
 
-## 6. Hooks: Subject ≠ Reason to Watch
+## 7. Hooks: Subject ≠ Reason to Watch
 
 | Subject | Opening hook |
 | :--- | :--- |
@@ -107,7 +150,7 @@ Percentages are a starting point; let audience behavior reshape them. Keep produ
 
 ---
 
-## 7. Publishing Checklist
+## 8. Publishing Checklist
 
 **Technical format**
 - `9:16` vertical, **1080 × 1920** or higher, exported from the production pipeline.
@@ -128,7 +171,7 @@ Percentages are a starting point; let audience behavior reshape them. Keep produ
 
 ---
 
-## 8. Hashtags
+## 9. Hashtags
 
 Hashtags are **classification and search signals**, not view boosters. Engagement and retention matter more.
 
@@ -147,7 +190,7 @@ Hashtags are **classification and search signals**, not view boosters. Engagemen
 | **Character Interactions** | #SciFi #Robots #Animation #AnimatedShort #Storytelling #SciFiComedy #ShortFilm #AnimationTok #OriginalCharacters #RobotHumor | `#TheVectorVoid #SciFi #Robots #AnimatedShort #Storytelling` |
 | **Philosophical Moments** | #Philosophy #Consciousness #ArtificialIntelligence #Existentialism #DeepThoughts #HumanNature #MeaningOfLife #SciFi #ThoughtProvoking #PhilosophyTok | `#TheVectorVoid #Philosophy #Consciousness #SciFi #ArtificialIntelligence` |
 | **Behind the Scenes** | #AIFilmmaking #AIAnimation #AIFilm #GenerativeAI #AIArt #Filmmaking #DigitalArt #Cinematography #BehindTheScenes #VisualEffects | `#TheVectorVoid #AIFilmmaking #AIAnimation #Cinematography #BehindTheScenes` |
-| **Cinematic Visual Experiments** | #Cinematic #Cinematography #VisualStorytelling #SciFiArt #ShortFilm #DigitalCinema #VisualArt #Animation #CGI #SciFi | `#TheVectorVoid #Cinematic #VisualStorytelling #SciFi #ShortFilm` |
+| **Cinematic Visual Experiments** | #Cinematic #VisualStorytelling #SciFiArt #ShortFilm #DigitalCinema #VisualArt #Animation #CGI #SciFi | `#TheVectorVoid #Cinematic #VisualStorytelling #SciFi #ShortFilm` |
 
 ### Topic-Specific Add-ons
 
@@ -167,7 +210,7 @@ These are relevance-based picks, not a popularity ranking. Check current popular
 
 ---
 
-## 9. Measuring Results
+## 10. Measuring Results
 
 Treat the first month as an **exploratory experiment**. Optimize for finding a **repeatable format**, not raw views.
 
@@ -192,7 +235,7 @@ Rules:
 
 ---
 
-## 10. Avoid / Instead
+## 11. Avoid / Instead
 
 | Avoid | Instead |
 | :--- | :--- |
@@ -209,7 +252,7 @@ Rules:
 
 ---
 
-## 11. Account Branding
+## 12. Account Branding
 
 | Element | Setting |
 | :--- | :--- |
@@ -226,7 +269,7 @@ Rules:
 
 ---
 
-## 12. Bottom Line
+## 13. Bottom Line
 
 The project sits at the intersection of four niches: **Computer Science × Science Fiction × Philosophy × Cinematic Storytelling**, and very few creators operate there.
 
