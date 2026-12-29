@@ -26,6 +26,7 @@ Centuries after civilization collapsed, humanity survives inside the towering, r
 ![](bible/images/visual-dna.jpg)
 
 #### [**TikTok & Shorts Strategy**](bible/tiktok.md) — Posting work-in-progress results as standalone shorts: content pillars, hooks, cadence, hashtags, and metrics
+![](bible/images/marina-towers-banner.jpg)
 
 ---
 
