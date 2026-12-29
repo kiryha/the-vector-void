@@ -44,6 +44,8 @@ Every Chicago environment is built from four visual strata that interlock withou
 
 The palette is built on **chromatic temperature tension**—restraining overall saturation so that cool atmospheric vastness and warm human intimacy make each other sing.
 
+![The Vector Void — 3x3 Color Palette](images/visual-dna-palette.svg)
+
 ### The Three Chromatic Registers
 
 - **The Cool Atmospheric Spine (Shadows & Distance)**  
