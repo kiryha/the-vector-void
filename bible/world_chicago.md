@@ -1,4 +1,4 @@
-# World & Visual Canon — Post-Collapse Chicago
+# World Canon — Post-Collapse Chicago
 ![](images/chicago.jpg)
 
 ## 1. Setting Overview: The Ruins of Chicago
@@ -47,14 +47,6 @@ Across Chicago, hardened pre-collapse municipal and industrial systems remain po
 
 ---
 
-## 5. Visual & Cinematography Rules (`9:16` Vertical)
+## 5. Visual & Cinematography Reference
 
-| Layer / Attribute | Visual Specification |
-| :--- | :--- |
-| **1. Base Skeleton** | Authentic Chicago architecture: limestone, terra-cotta, red brick, steel 'L' trestles, bascule bridges, modernist towers. |
-| **2. Decay Layer** | Soot, oxidized rust streaks, spalling concrete, cracked asphalt exposing historic cobblestones, creeping moss/ivy. |
-| **3. Dead High-Tech** | Gutted AC condensers, corroded satellite dishes, dead server racks repurposed as shelves or structural brackets. |
-| **4. 18th-C Parasitic Retrofit** | Riveted steel pods, timber/corrugated-iron shanties, catwalks, pulley hoists, rooftop water barrels, smoking stove pipes, sagging black cable bundles. |
-| **Framing (`9:16`)** | Compose strictly for vertical Y-axis depth: foreground character/prop at bottom, catwalks/bridges mid-frame, towering ruins/sky at top. |
-| **Optics & Film Look** | Vintage 35mm cinema lenses, golden-amber & warm tungsten practicals vs. slate-teal shadows, subtle halation, wet specular reflections, organic film grain. |
-| **Character Integration** | **Exaggerated cartoon proportions** rendered with **100% photorealistic materials, skin/metal micro-textures, and natural scene lighting**. |
+All look-development rules—the **Five Fundamental Visual Principles**, architectural & material strata, chromatic harmony, **large-format analog motion-picture photography** specs, `9:16` vertical framing, character integration, and Master/Short generation prompts—live in **[bible/visual_dna.md](visual_dna.md)**.

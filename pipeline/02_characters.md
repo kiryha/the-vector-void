@@ -3,7 +3,7 @@
 > **Status:** Placeholder — to be expanded during dedicated AI pipeline sessions.
 
 ## Objective
-Lock repeatable visual identity for the Core 5 cast (`bible/characters.md`) and episode hero props, preserving **exaggerated cartoon proportions** paired with **100% photorealistic materials, skin/metal detail, and 35mm lighting**.
+Lock repeatable visual identity for the Core 5 cast ([bible/characters.md](../bible/characters.md)) and episode hero props, preserving **exaggerated cartoon proportions** paired with **100% photorealistic materials, skin/metal detail, and large-format analog lighting** ([bible/visual_dna.md](../bible/visual_dna.md)).
 
 ## Planned Sections (TODO)
 - [ ] **Character Kit Standard (Per Character):**

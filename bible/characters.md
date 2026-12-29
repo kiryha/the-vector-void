@@ -1,7 +1,7 @@
 # Character Bible — *The Vector Void* (Core 5)
 
 Format: **5 main characters** (**2 robots, 3 humans**) designed for `9:16` vertical ~120-second episodes.  
-Visual Rule: **35mm photorealistic materials, textures, and lighting** combined with **exaggerated cartoon proportions** for instant silhouette readability and comedic contrast.
+Visual Rule: **Large-format analog motion-picture photography** (100% photorealistic materials, textures, and lighting; see [bible/visual_dna.md](visual_dna.md)) combined with **exaggerated cartoon proportions** for instant silhouette readability and comedic contrast.
 
 ![](images/characters.jpg)
 

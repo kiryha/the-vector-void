@@ -16,7 +16,7 @@ Across standalone episodes, subtle anomalies accumulate—impossible architectur
 
 ## 2. Tone & Entertainment Ratio
 
-- **References:** *Futurama* (ensemble chemistry & workplace absurdity), *Rick and Morty* (high-concept sci-fi mechanics pushed to dark comedic extremes), *Love, Death + Robots* (tactile 35mm visual punch & twist endings).
+- **References:** *Futurama* (ensemble chemistry & workplace absurdity), *Rick and Morty* (high-concept sci-fi mechanics pushed to dark comedic extremes), *Love, Death + Robots* (tactile large-format analog visual punch & twist endings).
 - **Entertainment First (~80% Adventure & Comedy / ~20% CS "Aha!"):**
   - **Never lecture.** Characters never pause danger to teach a school lesson or point at floating classroom diagrams.
   - **CS is the heist/survival mechanic:** Every CS chapter from `bible/cs_source/` becomes a physical trap, a broken machine rule, or a clever exploit ("the cliff"). The audience understands *state*, *overflow*, *binary*, or *hash collisions* effortlessly because watching the crew survive it makes the logic visceral and funny.
@@ -52,7 +52,7 @@ Designed for fast, high-retention sci-fi storytelling without filler, while keep
 ## 5. Visual Direction Summary
 
 - **Photorealistic World & Materials + Exaggerated Cartoon Proportions:**
-  - **Surfaces, Lighting & Optics:** Gritty 35mm live-action cinema aesthetic—oxidized steel, wet cobblestones, tungsten practicals, golden-hour haze, optical halation, and organic silver-halide film grain.
+  - **Surfaces, Lighting & Optics:** Large-format analog motion-picture photography—oxidized steel, wet cobblestones, warm tungsten practicals, sunset haze, shallow depth of field, subtle optical halation, and fine organic film grain (full look-dev & prompts in [bible/visual_dna.md](visual_dna.md)).
   - **Character Design:** Expressive, **exaggerated cartoon silhouettes and facial/body proportions** (distinctive head-to-body ratios, stylized silhouettes, readable micro-silhouettes in vertical `9:16`), rendered with 100% physically plausible skin pores, fabric weaves, grease, rust, and weathered paint.
 
 ---

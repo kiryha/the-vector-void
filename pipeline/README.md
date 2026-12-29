@@ -14,7 +14,7 @@ Treat image models and 3D blockouts as the **world/compositor ("Bake")**, and vi
 1. **[01_environments.md](./01_environments.md) — Environment Kits (`9:16`)**  
    Character-free post-collapse Chicago master plates, reverse angles, and optional 3D/Houdini layout passes.
 2. **[02_characters.md](./02_characters.md) — Character & Prop Kits**  
-   Consistent multi-angle character sheets combining **exaggerated cartoon proportions** with **35mm photorealistic materials/lighting**.
+   Consistent multi-angle character sheets combining **exaggerated cartoon proportions** with **large-format analog photorealistic materials/lighting**.
 3. **[03_shots_and_video.md](./03_shots_and_video.md) — Keyframe Baking & Motion**  
    Pre-compositing characters + props + environments into locked "Shot 0" master keyframes, then driving motion via Veo / 3D camera guides.
 4. **[04_audio_and_post.md](./04_audio_and_post.md) — Voice, Lip-Sync, SFX & Edit**  
@@ -24,5 +24,5 @@ Treat image models and 3D blockouts as the **world/compositor ("Bake")**, and vi
 
 ## Global Technical Targets
 - **Framing:** `9:16` vertical (native Y-axis composition, never cropped from `16:9`).
-- **Look:** 35mm cinema optics, halation, silver-halide grain, photorealistic textures over stylized cartoon character silhouettes.
+- **Look:** Large-format analog motion-picture photography—fast cinema optics, shallow depth of field, subtle halation, organic film grain, and photorealistic textures over stylized cartoon character silhouettes (canonical look-dev & master prompts in [bible/visual_dna.md](../bible/visual_dna.md)).
 - **Asset Storage:** Store all generated kits, plates, renders, and clips under `C:\Users\kko8\OneDrive\projects\the_vector_void`.
