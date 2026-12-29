@@ -2,13 +2,11 @@
 
 > *"The apocalypse is ancient history. These images are photographs of the present."*
 
+![](images/visual-dna.jpg)
+
 *The Vector Void* is defined by an emotional contrast: the **monumental remains of a forgotten technological civilization** paired with the **intimate warmth of everyday life** growing inside them.
 
 There is melancholy, nostalgia, curiosity, a sense of adventure, and a surprisingly comforting atmosphere. The collapse happened so long ago that its aftermath has become ordinary life. Architecture has evolved almost biologically—buildings have grown into one another, acquired new organs, and adapted across generations of inhabitants. The world feels ancient, technologically sophisticated, mechanically primitive, and deeply human all at once.
-
-| ![Monumental post-collapse Marina City and Chicago River at sunset](images/visual-dna/01_monumental_chicago.jpg) | ![Street canyon, wet cobblestones, tungsten stalls, and sunset haze](images/visual-dna/04_color_and_atmosphere.jpg) |
-| :---: | :---: |
-| *Colossal ruins reclaimed by centuries of lived-in habitation* | *Warm domestic islands glowing inside cool atmospheric canyons* |
 
 ---
 
@@ -40,10 +38,6 @@ Every Chicago environment is built from four visual strata that interlock withou
 - **Clustered Detail (Never Uniform Noise):** Distribute complexity in irregular, meaningful clusters, alternating densely detailed zones with quieter surfaces and open atmospheric space.
 - **Tactile Truth:** Weathered concrete, oxidized steel, aged copper, faded industrial paint, reclaimed timber, dirty glass, worn leather, and stained fabrics—marked by dents, scratches, dust, moisture, oil stains, uneven welds, and visible handmade repairs. Every object feels manufactured, used, and fixed by someone.
 
-| ![Cloud Gate colonized by multi-level dwellings and chimneys](images/visual-dna/02_organic_growth.jpg) | ![Riveted blue-patina steel pod and oxidized copper ducting on concrete balconies](images/visual-dna/03_accumulated_history.jpg) |
-| :---: | :---: |
-| *Civilization as organic growth over Chicago landmarks* | *Accumulated history: riveted metal, oxidized copper, laundry, and warm interior life* |
-
 ---
 
 ## 3. Lighting & Color Harmony
@@ -66,9 +60,6 @@ The palette is built on **chromatic temperature tension**—restraining overall 
 - **Aerial Perspective:** Volumetric sunbeams, illuminated dust motes, drifting stove smoke, wet specular reflections, and subtle lakefront moisture separate foreground, midground, and colossal background layers.
 - **Preserved Shadows & Luminous Midtones:** Soft contrast with gentle highlight roll-off—never crushed blacks or exaggerated HDR.
 
-![Warm tungsten-lit rusted kitchen interior overlooking sunset city ruins](images/visual-dna/05_warm_interior.jpg)
-*Warm life within a cold world: tungsten amber practicals and weathered metal framing the golden-hour ruins outside.*
-
 ---
 
 ## 4. Cinematography & Character Integration
@@ -82,10 +73,6 @@ Every frame should feel like a photograph captured by a cinematographer physical
 
 ### Character Integration Rule
 Human and robot characters retain **exaggerated cartoon silhouettes and facial/body proportions** (for instant readability and comedic contrast in `9:16`), rendered with **100% photorealistic materials, skin pores, fabric weaves, chipped industrial paint, grease, rust, and natural scene lighting**—integrated seamlessly into the large-format analog optical plane.
-
-| ![Shallow depth of field rooftop windmill, skybridge silhouette, and blurred towers](images/visual-dna/06_optics_and_scale.jpg) | ![Luna and Roberto standing on wet Chicago cobblestones at Marina Towers](images/visual-dna/07_character_integration.jpg) |
-| :---: | :---: |
-| *Large-format shallow DOF: intimate human silhouette against monumental bokeh* | *Exaggerated cartoon proportions fused with 100% photorealistic materials and optics* |
 
 ---
 
@@ -146,6 +133,50 @@ Soft sunset sunlight, warm golden highlights, cool desaturated blue shadows with
 Fast premium cinema optics, shallow depth of field, smooth focus falloff, organic bokeh, subtle halation, delicate chromatic aberration, fine analog film grain and gentle highlight roll-off.
 
 Photographic realism, tactile materials, quiet melancholy, nostalgic warmth, mystery and a persistent sense of life thriving among the remains of a forgotten civilization.
+```
+
+### Reconstruction / "Reset" Prompt (Cross-Model Re-Bake & Artifact Cleanup)
+
+Use this when switching from one image model to another to "reset" a degraded generation—treating the previous output as a visual blueprint and rebuilding fresh, physically plausible detail instead of sharpening existing artifacts.
+
+```text
+Using the provided reference image as the source of truth, reconstruct the image from scratch as a high-fidelity, photorealistic cinematic frame from a high-budget science fiction movie.
+
+Treat the reference as a degraded visual blueprint rather than a finished image. Rebuild its visual information with fresh, physically plausible details instead of reproducing its existing artifacts or simply sharpening the pixels.
+
+**Preserve:**
+- Exact composition, framing, camera position, perspective and aspect ratio.
+- Architecture, geometry, proportions, silhouettes and object placement.
+- Environmental storytelling and original artistic direction.
+- Lighting direction, time of day, atmospheric conditions and color palette.
+- Depth of field, atmospheric perspective and natural separation between foreground and background.
+
+**Reconstruct and improve:**
+- High-frequency surface details and realistic material microstructure.
+- Physically plausible metal reflections, oxidation, corrosion, weathered wood, concrete and glass.
+- Fine architectural details, structural connections, cables, pipes, railings and mechanical components.
+- Natural variation in surface roughness, dirt, scratches, dust and weathering.
+- Realistic smoke, atmospheric scattering, indirect illumination and contact shadows.
+- Clean, coherent geometry and well-defined object boundaries.
+
+**Remove:**
+- Compression artifacts and accumulated generative artifacts.
+- Muddy, melted, smeared or repetitive textures.
+- Artificial sharpening, edge halos and excessive local contrast.
+- Plastic-looking materials and painterly surface treatment.
+- Incoherent geometry and meaningless visual noise.
+
+**Visual target:**
+
+Large-format IMAX cinematography, exceptional material realism, physically plausible lighting, natural optical softness, subtle organic film grain, rich tonal range and sophisticated cinematic color grading.
+
+Prioritize authentic photographic detail over artificial sharpness. Detail should emerge from realistic physical structures and materials rather than procedural noise.
+
+Do not redesign, beautify, simplify or reinterpret the environment. Do not introduce new major objects or alter the composition.
+
+The result should look like a fresh photograph of the exact same physical environment, captured with a superior camera, rather than an enhanced version of a degraded digital image.
+
+Generate at the highest available native resolution.
 ```
 
 ### Negative Constraints (What to Avoid)

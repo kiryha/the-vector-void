@@ -23,7 +23,7 @@ Centuries after civilization collapsed, humanity survives inside the towering, r
 ![](bible/images/chicago.jpg)
 
 #### [**Visual DNA**](bible/visual_dna.md) — Large-format analog look, 5 visual principles, color harmony, and master generation prompts
-![](bible/images/visual-dna/01_monumental_chicago.jpg)
+![](bible/images/visual-dna.jpg)
 
 #### [**TikTok & Shorts Strategy**](bible/tiktok.md) — Posting work-in-progress results as standalone shorts: content pillars, hooks, cadence, hashtags, and metrics
 
