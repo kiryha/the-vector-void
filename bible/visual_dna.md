@@ -85,122 +85,56 @@ Human and robot characters retain **exaggerated cartoon silhouettes and facial/b
 ### Master Visual Prompt (Full Detail — Sketches, 3D Blockouts & Reference Compositions)
 
 ```text
-Transform the supplied reference composition into a cinematic photograph from
-the universe of The Vector Void.
+Transform the supplied reference composition into a cinematic photograph from the universe of The Vector Void.
 
-Preserve the original composition, camera position, perspective, framing,
-spatial relationships, major architectural silhouettes, relative proportions
-and subject placement. Develop the intermediate and fine details while
-maintaining the original visual hierarchy.
+Preserve the original composition, camera position, perspective, framing, spatial relationships, major architectural silhouettes, relative proportions and subject placement. Develop the intermediate and fine details while maintaining the original visual hierarchy.
 
 WORLD AND ATMOSPHERE
-Post-apocalyptic Chicago, centuries after the collapse of technological
-civilization. Humans and surviving robots coexist among the monumental
-remains of a forgotten world.
-Civilization has gradually returned. Generations of everyday life have
-accumulated over the ruins, much like vegetation slowly reclaiming abandoned
-cities or hillside favelas spreading across mountains.
-Old buildings, machinery and infrastructure have intertwined into entirely
-new architectural organisms. The city feels organically evolved, endlessly
-modified, repaired, inhabited and adapted.
-A peculiar mixture of melancholy, nostalgia, warmth, mystery and quiet
-optimism. A beautiful, imperfect world that has learned to live with its own
-destruction.
+Post-apocalyptic Chicago, centuries after the collapse of technological civilization. Humans and surviving robots coexist among the monumental remains of a forgotten world.
+Civilization has gradually returned. Generations of everyday life have accumulated over the ruins, much like vegetation slowly reclaiming abandoned cities or hillside favelas spreading across mountains.
+Old buildings, machinery and infrastructure have intertwined into entirely new architectural organisms. The city feels organically evolved, endlessly modified, repaired, inhabited and adapted.
+A peculiar mixture of melancholy, nostalgia, warmth, mystery and quiet optimism. A beautiful, imperfect world that has learned to live with its own destruction.
 
 ARCHITECTURE AND SCALE
-Colossal architectural scale, immense urban canyons, monumental industrial
-structures and profound spatial depth. The overwhelming scale of the Old
-World contrasted with the intimate human scale of its new inhabitants.
-Authentic Chicago architecture partially destroyed and gradually consumed by
-irregular clusters of improvised construction. Fragmented skyscrapers,
-exposed structural skeletons, suspended dwellings, elevated walkways,
-repurposed industrial machinery and densely interconnected habitats.
-Softly rounded industrial forms, riveted metal enclosures, curved windows,
-salvaged transportation vehicles integrated into buildings, handmade
-mechanical systems, exposed ventilation ducts, copper tubing, suspended
-cables, water reservoirs, chimneys and primitive power generators.
-Architecture accumulated over centuries without centralized planning.
-Asymmetrical, unpredictable, structurally convincing and functionally
-motivated.
+Colossal architectural scale, immense urban canyons, monumental industrial structures and profound spatial depth. The overwhelming scale of the Old World contrasted with the intimate human scale of its new inhabitants.
+Authentic Chicago architecture partially destroyed and gradually consumed by irregular clusters of improvised construction. Fragmented skyscrapers, exposed structural skeletons, suspended dwellings, elevated walkways, repurposed industrial machinery and densely interconnected habitats.
+Softly rounded industrial forms, riveted metal enclosures, curved windows, salvaged transportation vehicles integrated into buildings, handmade mechanical systems, exposed ventilation ducts, copper tubing, suspended cables, water reservoirs, chimneys and primitive power generators.
+Architecture accumulated over centuries without centralized planning. Asymmetrical, unpredictable, structurally convincing and functionally motivated.
 
 DETAIL AND MATERIALS
-Extraordinary richness of architectural, mechanical and environmental detail
-across multiple scales. A clear hierarchy of massive primary forms,
-medium-sized functional structures, smaller assemblies and intricate
-microscopic details.
-Distribute complexity in irregular, meaningful clusters, alternating densely
-detailed areas with quieter surfaces and open spaces.
-Authentic physical materials with deeply layered histories. Weathered
-concrete, oxidized steel, aged copper, faded industrial paint, reclaimed
-timber, dirty glass, worn leather, stained fabrics and handmade repairs.
-Subtle imperfections everywhere: corrosion, dents, scratches, accumulated
-dust, moisture, oil stains, uneven welds, replacement components and traces
-of repeated maintenance. Every object feels physically manufactured, used and
-repaired by someone.
+Extraordinary richness of architectural, mechanical and environmental detail across multiple scales. A clear hierarchy of massive primary forms, medium-sized functional structures, smaller assemblies and intricate microscopic details.
+Distribute complexity in irregular, meaningful clusters, alternating densely detailed areas with quieter surfaces and open spaces.
+Authentic physical materials with deeply layered histories. Weathered concrete, oxidized steel, aged copper, faded industrial paint, reclaimed timber, dirty glass, worn leather, stained fabrics and handmade repairs.
+Subtle imperfections everywhere: corrosion, dents, scratches, accumulated dust, moisture, oil stains, uneven welds, replacement components and traces of repeated maintenance. Every object feels physically manufactured, used and repaired by someone.
 
 LIGHTING AND COLOR
-Soft late-afternoon sunlight and atmospheric sunset illumination. Low
-directional sunlight filtering through clouds, buildings and suspended
-particles.
-Warm golden highlights against cool, desaturated blue and slate-teal shadows.
-Rich chromatic separation with restrained saturation, soft contrast, luminous
-midtones and beautifully preserved shadow detail.
-Warm tungsten practical lights, glowing windows and small islands of domestic
-warmth scattered throughout the cold industrial environment.
-Pronounced atmospheric perspective. Successive layers of architecture
-gradually dissolve into luminous haze. Volumetric sunlight, suspended dust
-catching the light, drifting smoke, delicate reflections and subtle moisture
-in the air.
+Soft late-afternoon sunlight and atmospheric sunset illumination. Low directional sunlight filtering through clouds, buildings and suspended particles.
+Warm golden highlights against cool, desaturated blue and slate-teal shadows. Rich chromatic separation with restrained saturation, soft contrast, luminous midtones and beautifully preserved shadow detail.
+Warm tungsten practical lights, glowing windows and small islands of domestic warmth scattered throughout the cold industrial environment.
+Pronounced atmospheric perspective. Successive layers of architecture gradually dissolve into luminous haze. Volumetric sunlight, suspended dust catching the light, drifting smoke, delicate reflections and subtle moisture in the air.
 
 CINEMATOGRAPHY
-Large-format analog motion-picture photography, captured with exceptional
-fast cinema lenses.
-Shallow depth of field, precise selective focus, smooth optical focus
-falloff, beautifully rendered organic bokeh and soft foreground separation.
-Preserve the monumental sense of scale and spatial depth.
-Natural photographic exposure, gentle highlight roll-off, soft halation
-around bright light sources, subtle lens flares, delicate chromatic
-aberration, slight optical imperfections and fine organic film grain.
-A tactile, analog photographic quality. Exceptional material fidelity within
-the focal plane, combined with atmospheric softness and natural optical
-imperfections throughout the image.
-The image should feel like a photograph taken by a cinematographer physically
-present in this world, capturing a fleeting moment of an existing
-civilization.
+Large-format analog motion-picture photography, captured with exceptional fast cinema lenses.
+Shallow depth of field, precise selective focus, smooth optical focus falloff, beautifully rendered organic bokeh and soft foreground separation. Preserve the monumental sense of scale and spatial depth.
+Natural photographic exposure, gentle highlight roll-off, soft halation around bright light sources, subtle lens flares, delicate chromatic aberration, slight optical imperfections and fine organic film grain.
+A tactile, analog photographic quality. Exceptional material fidelity within the focal plane, combined with atmospheric softness and natural optical imperfections throughout the image.
+The image should feel like a photograph taken by a cinematographer physically present in this world, capturing a fleeting moment of an existing civilization.
 ```
 
 ### Short Everyday Prompt (When Strong Visual References Are Already Supplied)
 
 ```text
-Preserve the supplied composition, camera geometry, perspective, silhouettes
-and spatial relationships. Develop the scene into a large-format analog
-cinematic photograph from The Vector Void.
+Preserve the supplied composition, camera geometry, perspective, silhouettes and spatial relationships. Develop the scene into a large-format analog cinematic photograph from The Vector Void.
 
-Post-apocalyptic Chicago centuries after civilization collapsed. Humans and
-robots coexist among colossal ruins gradually reclaimed by generations of new
-life. Architecture has evolved organically, spreading over abandoned
-infrastructure like vegetation reclaiming a city or hillside favelas covering
-mountains. Old buildings, industrial machinery and improvised dwellings have
-intertwined into complex architectural organisms.
+Post-apocalyptic Chicago centuries after civilization collapsed. Humans and robots coexist among colossal ruins gradually reclaimed by generations of new life. Architecture has evolved organically, spreading over abandoned infrastructure like vegetation reclaiming a city or hillside favelas covering mountains. Old buildings, industrial machinery and improvised dwellings have intertwined into complex architectural organisms.
 
-Monumental scale contrasted with intimate human habitation. Extraordinary
-multiscale architectural and mechanical detail, distributed in irregular
-functional clusters. Weathered concrete, oxidized steel, aged copper, faded
-painted metal, reclaimed timber, intricate handmade repairs and authentic
-material imperfections.
+Monumental scale contrasted with intimate human habitation. Extraordinary multiscale architectural and mechanical detail, distributed in irregular functional clusters. Weathered concrete, oxidized steel, aged copper, faded painted metal, reclaimed timber, intricate handmade repairs and authentic material imperfections.
 
-Soft sunset sunlight, warm golden highlights, cool desaturated blue shadows
-with rich preserved detail, glowing tungsten practicals, atmospheric haze,
-volumetric rays, suspended illuminated dust, drifting smoke and pronounced
-aerial perspective.
+Soft sunset sunlight, warm golden highlights, cool desaturated blue shadows with rich preserved detail, glowing tungsten practicals, atmospheric haze, volumetric rays, suspended illuminated dust, drifting smoke and pronounced aerial perspective.
 
-Fast premium cinema optics, shallow depth of field, smooth focus falloff,
-organic bokeh, subtle halation, delicate chromatic aberration, fine analog
-film grain and gentle highlight roll-off.
+Fast premium cinema optics, shallow depth of field, smooth focus falloff, organic bokeh, subtle halation, delicate chromatic aberration, fine analog film grain and gentle highlight roll-off.
 
-Photographic realism, tactile materials, quiet melancholy, nostalgic warmth,
-mystery and a persistent sense of life thriving among the remains of a
-forgotten civilization.
+Photographic realism, tactile materials, quiet melancholy, nostalgic warmth, mystery and a persistent sense of life thriving among the remains of a forgotten civilization.
 ```
 
 ### Reconstruction / "Reset" Prompt (Cross-Model Re-Bake & Artifact Cleanup)
@@ -208,33 +142,23 @@ forgotten civilization.
 Use this when switching from one image model to another to "reset" a degraded generation—treating the previous output as a visual blueprint and rebuilding fresh, physically plausible detail instead of sharpening existing artifacts.
 
 ```text
-Using the provided reference image as the source of truth, reconstruct the
-image from scratch as a high-fidelity, photorealistic cinematic frame from a
-high-budget science fiction movie.
+Using the provided reference image as the source of truth, reconstruct the image from scratch as a high-fidelity, photorealistic cinematic frame from a high-budget science fiction movie.
 
-Treat the reference as a degraded visual blueprint rather than a finished
-image. Rebuild its visual information with fresh, physically plausible
-details instead of reproducing its existing artifacts or simply sharpening
-the pixels.
+Treat the reference as a degraded visual blueprint rather than a finished image. Rebuild its visual information with fresh, physically plausible details instead of reproducing its existing artifacts or simply sharpening the pixels.
 
 **Preserve:**
 - Exact composition, framing, camera position, perspective and aspect ratio.
 - Architecture, geometry, proportions, silhouettes and object placement.
 - Environmental storytelling and original artistic direction.
 - Lighting direction, time of day, atmospheric conditions and color palette.
-- Depth of field, atmospheric perspective and natural separation between
-  foreground and background.
+- Depth of field, atmospheric perspective and natural separation between foreground and background.
 
 **Reconstruct and improve:**
 - High-frequency surface details and realistic material microstructure.
-- Physically plausible metal reflections, oxidation, corrosion, weathered
-  wood, concrete and glass.
-- Fine architectural details, structural connections, cables, pipes, railings
-  and mechanical components.
-- Natural variation in surface roughness, dirt, scratches, dust and
-  weathering.
-- Realistic smoke, atmospheric scattering, indirect illumination and contact
-  shadows.
+- Physically plausible metal reflections, oxidation, corrosion, weathered wood, concrete and glass.
+- Fine architectural details, structural connections, cables, pipes, railings and mechanical components.
+- Natural variation in surface roughness, dirt, scratches, dust and weathering.
+- Realistic smoke, atmospheric scattering, indirect illumination and contact shadows.
 - Clean, coherent geometry and well-defined object boundaries.
 
 **Remove:**
@@ -246,20 +170,13 @@ the pixels.
 
 **Visual target:**
 
-Large-format IMAX cinematography, exceptional material realism, physically
-plausible lighting, natural optical softness, subtle organic film grain, rich
-tonal range and sophisticated cinematic color grading.
+Large-format IMAX cinematography, exceptional material realism, physically plausible lighting, natural optical softness, subtle organic film grain, rich tonal range and sophisticated cinematic color grading.
 
-Prioritize authentic photographic detail over artificial sharpness. Detail
-should emerge from realistic physical structures and materials rather than
-procedural noise.
+Prioritize authentic photographic detail over artificial sharpness. Detail should emerge from realistic physical structures and materials rather than procedural noise.
 
-Do not redesign, beautify, simplify or reinterpret the environment. Do not
-introduce new major objects or alter the composition.
+Do not redesign, beautify, simplify or reinterpret the environment. Do not introduce new major objects or alter the composition.
 
-The result should look like a fresh photograph of the exact same physical
-environment, captured with a superior camera, rather than an enhanced version
-of a degraded digital image.
+The result should look like a fresh photograph of the exact same physical environment, captured with a superior camera, rather than an enhanced version of a degraded digital image.
 
 Generate at the highest available native resolution.
 ```
@@ -267,8 +184,5 @@ Generate at the highest available native resolution.
 ### Negative Constraints (What to Avoid)
 
 ```text
-Avoid sterile science-fiction aesthetics, excessive neon, decorative
-steampunk machinery, uniform procedural detailing, artificial digital
-sharpness, crushed blacks, exaggerated HDR, synthetic plastic surfaces and
-generic dystopian imagery.
+Avoid sterile science-fiction aesthetics, excessive neon, decorative steampunk machinery, uniform procedural detailing, artificial digital sharpness, crushed blacks, exaggerated HDR, synthetic plastic surfaces and generic dystopian imagery.
 ```
